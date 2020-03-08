@@ -1,4 +1,4 @@
-# CommittedStartup.org <- not a link
+# CommittedStartup.org <- not a link (yet)
 
 ## We've started something good. 
 And so have you.
